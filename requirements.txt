@@ -1,0 +1,10 @@
+# GUI
+reflex==0.8.27
+pyyaml==6.0.3
+
+# API
+httpx==0.28.1
+httpx[http2]>=0.23.0
+
+# Validation
+openpyxl==3.1.5
